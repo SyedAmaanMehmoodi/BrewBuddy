@@ -1,0 +1,240 @@
+/* === GLOBAL === */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f9f4f0;
+  color: #4b3621;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* === NAVBAR === */
+.navbar {
+  background: #3b2e2a;
+  color: white;
+  padding: 1em 2em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar nav a {
+  margin-left: 1em;
+  text-decoration: none;
+  color: white;
+}
+
+.btn-order {
+  background: #d1a054;
+  padding: 0.5em 1em;
+  border-radius: 20px;
+}
+
+/* === HERO === */
+.hero {
+  display: flex;
+  padding: 3em;
+  background: #e9e0d8;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.hero-text h1 {
+  font-size: 3em;
+  margin: 0;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 1em;
+  background: #d1a054;
+  padding: 0.5em 1.2em;
+  border-radius: 5px;
+  color: white;
+  text-decoration: none;
+}
+
+.hero-img img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 10px;
+}
+
+/* === WHY CHOOSE US === */
+.why-choose {
+  text-align: center;
+  padding: 3em 2em;
+  background: #fff;
+}
+
+/* === PRODUCT CARDS === */
+.product-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2em;
+  padding: 2em;
+}
+
+.card {
+  background: #fff;
+  padding: 1em;
+  border-radius: 10px;
+  width: 220px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+/* === HAPPY HOURS === */
+.happy-hours {
+  background: #e0d6cd;
+  padding: 2em;
+  text-align: center;
+}
+
+/* === FOOTER === */
+footer {
+  background: #3b2e2a;
+  color: white;
+  padding: 2em;
+  text-align: center;
+}
+
+.contact-info a {
+  color: #ffd17f;
+  text-decoration: none;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
+
+/* === ORDER FORM === */
+.order-form-section {
+  padding: 3em 2em;
+  background: #f3ece7;
+  text-align: center;
+}
+
+.order-form {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: left;
+  background: #fff;
+  padding: 2em;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.order-form label {
+  display: block;
+  margin: 1em 0 0.5em;
+  font-weight: 600;
+}
+
+.order-form input,
+.order-form select,
+.order-form textarea {
+  width: 100%;
+  padding: 0.6em;
+  font-size: 1em;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+.size-options {
+  display: flex;
+  gap: 1em;
+  margin-top: 0.5em;
+  margin-bottom: 1em;
+}
+
+.size-options label {
+  font-weight: normal;
+}
+
+.order-form button {
+  margin-top: 1.5em;
+  padding: 0.6em 1.5em;
+  background: #d1a054;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.order-form button:hover {
+  background: #c49336;
+}
+
+/* === MODAL (Order + Story) === */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal-content {
+  background: #fffaf4;
+  padding: 2em;
+  border-radius: 10px;
+  text-align: center;
+  max-width: 600px;
+  width: 90%;
+  color: #3b2e2a;
+}
+
+.modal-content em {
+  color: #a95c38;
+}
+
+.close-btn {
+  margin-top: 1.5em;
+  padding: 0.6em 1.5em;
+  background: #d1a054;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.close-btn:hover {
+  background: #c49336;
+}
+
+/* === RESPONSIVE === */
+@media screen and (max-width: 600px) {
+  .size-options {
+    flex-direction: column;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-img img {
+    margin-top: 1em;
+  }
+}

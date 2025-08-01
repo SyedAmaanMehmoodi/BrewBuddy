@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Order Now | BrewBuddy</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">☕ BrewBuddy</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="index.html#menu">Menu</a>
+      <a href="#" id="openStoryModal">Our Story</a>
+      <a href="index.html#contact">Contact</a>
+      <a href="order.html" class="btn-order">Order Now</a>
+    </nav>
+  </header>
+
+  <section class="order-form-section">
+    <h2>Order Your Brew</h2>
+    <form class="order-form" id="brewForm">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required />
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required />
+
+      <label for="coffee">Select Coffee</label>
+      <select id="coffee" name="coffee">
+        <option>Espresso</option>
+        <option>Latte</option>
+        <option>Cold Brew</option>
+        <option>Cappuccino</option>
+      </select>
+
+      <label>Size</label>
+      <div class="size-options">
+        <label><input type="radio" name="size" value="Small" required /> Small</label>
+        <label><input type="radio" name="size" value="Medium" /> Medium</label>
+        <label><input type="radio" name="size" value="Large" /> Large</label>
+      </div>
+
+      <label for="qty">Quantity</label>
+      <input type="number" id="qty" name="qty" min="1" value="1" required />
+
+      <label for="msg">Message</label>
+      <textarea id="msg" name="msg" rows="3" placeholder="Any special request?"></textarea>
+
+      <button type="submit" class="btn">Place Order</button>
+    </form>
+  </section>
+
+  <!-- ✅ Order Popup -->
+  <div class="modal" id="orderModal">
+    <div class="modal-content">
+      <h3>Order Placed 🎉</h3>
+      <p>Your Order ID is: <span id="orderIdDisplay"></span></p>
+      <p>Please call <strong>📞 8074841129</strong> and mention your Order ID to confirm.</p>
+      <button class="close-btn" id="closeModal">Close</button>
+    </div>
+  </div>
+
+  <!-- ✅ Our Story Modal (optional) -->
+  <div class="modal" id="storyModal">
+    <div class="modal-content">
+      <h3>Our Story</h3>
+      <p>
+        BrewBuddy began with a simple thought: <em>“What if your cup of coffee was more than just caffeine?”</em><br><br>
+        Founded by <strong>Syed Amaan Mehmoodi</strong>, BrewBuddy was created to fuel not just your day — but your goals.
+        Whether you're coding, designing, or just chilling, we believe the right brew sets the vibe.
+      </p>
+      <p>
+        It started in a small kitchen, with beans from all over the world. Now we deliver handcrafted flavor to every desk and doorstep.
+      </p>
+      <p><strong>Join the BrewBuddy journey. One sip at a time.</strong></p>
+      <button class="close-btn" id="closeStoryModal">Close</button>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 BrewBuddy. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

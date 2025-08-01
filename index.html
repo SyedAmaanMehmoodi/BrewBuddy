@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BrewBuddy Coffee</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">☕ BrewBuddy</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#" id="openStoryModal">Our Story</a>
+      <a href="#contact">Contact</a>
+      <a href="order.html" class="btn-order">Order Now</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Savor the Perfect Brew!</h1>
+      <p>Indulge in exceptional beans, handcrafted with passion.</p>
+      <a href="#menu" class="btn">Browse Menu</a>
+    </div>
+    <div class="hero-img">
+      <img src="hero.jpg" alt="Coffee Cup" />
+    </div>
+  </section>
+
+  <section id="story" class="why-choose">
+    <h2>Why Choose Us?</h2>
+    <p>Freshly roasted, ethically sourced coffee with love in every sip.</p>
+    <a href="#" class="btn" id="openStoryFromButton">Visit Our Story</a>
+  </section>
+
+  <section id="menu" class="product-cards">
+    <div class="card">
+      <img src="expresso.jpg" alt="Espresso" />
+      <h3>Espresso</h3>
+      <p>Strong, bold, and unforgettable.</p>
+    </div>
+    <div class="card">
+      <img src="latte.jpg" alt="Latte" />
+      <h3>Latte</h3>
+      <p>Smooth & creamy — a perfect balance.</p>
+    </div>
+    <div class="card">
+      <img src="cold-brew.jpeg" alt="Cold Brew" />
+      <h3>Cold Brew</h3>
+      <p>Chilled to perfection with mellow notes.</p>
+    </div>
+    <div class="card">
+      <img src="cappuccino.jpeg" alt="Cappuccino" />
+      <h3>Cappuccino</h3>
+      <p>Foamy delight with bold espresso punch.</p>
+    </div>
+  </section>
+
+  <section class="happy-hours">
+    <h2>Morning Happy Hours</h2>
+    <p>Enjoy 20% off on all drinks from 7 AM to 10 AM!</p>
+  </section>
+
+  <footer id="contact">
+    <div class="contact-info">
+      <h3>Contact Us</h3>
+      <p><strong>Name:</strong> Syed Amaan Mehmoodi</p>
+      <p><strong>Phone:</strong> <a href="tel:8074841129">8074841129</a></p>
+      <p><strong>Email:</strong> <a href="mailto:amaansyed091@gmail.com">amaansyed091@gmail.com</a></p>
+      <p><strong>Instagram:</strong> <a href="https://instagram.com/amaanmehmoody" target="_blank">@amaanmehmoody</a></p>
+      <p>© 2025 BrewBuddy. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Our Story Modal -->
+  <div class="modal" id="storyModal">
+    <div class="modal-content">
+      <h3>Our Story</h3>
+      <p>
+        BrewBuddy began with a simple thought: <em>“What if your cup of coffee was more than just caffeine?”</em><br><br>
+        Founded by <strong>Syed Amaan Mehmoodi</strong>, BrewBuddy was created to fuel not just your day — but your goals.
+        Whether you're coding, designing, or just chilling, we believe the right brew sets the vibe.
+      </p>
+      <p>
+        It started in a small kitchen, with beans from all over the world. Now we deliver handcrafted flavor to every desk and doorstep.
+      </p>
+      <p><strong>Join the BrewBuddy journey. One sip at a time.</strong></p>
+      <button class="close-btn" id="closeStoryModal">Close</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
